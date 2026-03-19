@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotels &amp; Resorts – Banu Mukhtar Group</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+  <div class="container">
+    <a href="../index.html" class="text-decoration-none d-flex align-items-center" style="height:56px;">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 100" height="46" role="img" aria-label="Banu Mukhtar Group" style="display:block;">
+    <defs>
+      <linearGradient id="nG" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#DBA84E"/><stop offset="40%" stop-color="#F2D27A"/><stop offset="100%" stop-color="#A8751C"/></linearGradient>
+      <linearGradient id="nGH" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#A8751C"/><stop offset="50%" stop-color="#F2D27A"/><stop offset="100%" stop-color="#A8751C"/></linearGradient>
+      <linearGradient id="nGV" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F2D27A"/><stop offset="100%" stop-color="#8A5E10"/></linearGradient>
+      <filter id="nSh"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#000" flood-opacity="0.5"/></filter>
+      <filter id="nGl"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    </defs>
+    <polygon points="80,7 112,25.5 112,62.5 80,81 48,62.5 48,25.5" fill="rgba(12,12,12,0.4)" stroke="url(#nG)" stroke-width="2.5" filter="url(#nSh)"/>
+    <rect x="76.5" y="18" width="7" height="52" fill="url(#nGV)" rx="0.8"/>
+    <rect x="56" y="22.5" width="52" height="4.5" fill="url(#nGH)" rx="0.8"/>
+    <line x1="104" y1="27" x2="104" y2="55" stroke="#D4A040" stroke-width="1.8" opacity="0.8"/>
+    <rect x="98.5" y="55" width="11" height="8.5" fill="url(#nG)" rx="1.2" filter="url(#nGl)"/>
+    <path d="M101.5,60 Q104,66 106.5,60" fill="none" stroke="rgba(0,0,0,0.6)" stroke-width="1.2"/>
+    <line x1="80" y1="18" x2="104" y2="24" stroke="#C8952A" stroke-width="1.4" opacity="0.6"/>
+    <line x1="80" y1="18" x2="58" y2="24" stroke="#C8952A" stroke-width="1.2" opacity="0.5"/>
+    <rect x="67" y="24" width="10" height="10" fill="url(#nG)" rx="1" opacity="0.85"/>
+    <rect x="69" y="26" width="6" height="5" fill="rgba(0,0,0,0.7)" rx="0.5"/>
+    <circle cx="80" cy="66" r="5" fill="none" stroke="url(#nG)" stroke-width="2"/>
+    <circle cx="80" cy="66" r="2" fill="url(#nG)"/>
+    <line x1="65" y1="68" x2="75" y2="66" stroke="url(#nGH)" stroke-width="2.2"/>
+    <line x1="95" y1="68" x2="85" y2="66" stroke="url(#nGH)" stroke-width="2.2"/>
+    <rect x="60" y="68" width="11" height="3" fill="url(#nG)" rx="0.5"/>
+    <rect x="93" y="68" width="11" height="3" fill="url(#nG)" rx="0.5"/>
+    <rect x="52" y="71" width="56" height="2" fill="url(#nGH)" rx="1" opacity="0.7"/>
+    <text x="138" y="51" font-family="Georgia,serif" font-size="36" font-weight="700" letter-spacing="7" fill="url(#nG)" filter="url(#nSh)">BANU MUKHTAR</text>
+    <rect x="138" y="61" width="390" height="0.9" fill="url(#nGH)" opacity="0.45"/>
+    <polygon points="333,56.5 338,61 333,65.5 328,61" fill="url(#nG)" opacity="0.9"/>
+    <text x="138" y="82" font-family="Georgia,sans-serif" font-size="9" letter-spacing="5" fill="#C8952A" opacity="0.9">ENGINEERING  &amp;  CONSTRUCTION  GROUP</text>
+  </svg>
+</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+        <li class="nav-item dropdown" id="groupDropdown">
+          <a class="nav-link dropdown-toggle active" href="../group-companies/index.html">Group Companies</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="contracting.html">Engineering &amp; Contracting</a></li>
+            <li><a class="dropdown-item" href="products.html">Concrete Products</a></li>
+            <li><a class="dropdown-item" href="steel.html">Pre-Engineered Buildings</a></li>
+            <li><a class="dropdown-item" href="mep.html">MEP Services</a></li>
+            <li><a class="dropdown-item" href="interiors.html">Interiors</a></li>
+            <li><a class="dropdown-item active" href="hotels.html">Hotels &amp; Resorts</a></li>
+            <li><a class="dropdown-item" href="farms.html">Farms</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="../projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="../products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE BANNER -->
+<section class="page-banner" style="background-image: url('https://banumukhtar.com/assets/img/projectimg1.jpg');">
+  <div class="page-banner-overlay"></div>
+  <div class="container page-banner-content">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb mb-3">
+        <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+        <li class="breadcrumb-item"><a href="index.html">Group Companies</a></li>
+        <li class="breadcrumb-item active">Hotels &amp; Resorts</li>
+      </ol>
+    </nav>
+    <h1 class="page-banner-title">Hotels &amp; Resorts</h1>
+    <p class="page-banner-subtitle">Banu Mukhtar Hotels &amp; Resorts</p>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="section-pad bg-surface-dark">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 reveal">
+        <span class="section-eyebrow">About the Company</span>
+        <h2 class="section-title">Banu Mukhtar <span class="text-gold">Hotels &amp; Resorts</span></h2>
+        <p class="text-muted-light mb-4">Banu Mukhtar Hotels &amp; Resorts operates a growing portfolio of premium hospitality destinations across Pakistan's most breathtaking natural landscapes. We create immersive retreat experiences that connect guests with nature while providing world-class comforts and personalised service.</p>
+        <p class="text-muted-light mb-4">Our properties are designed with a deep respect for their natural surroundings — each resort harmoniously integrated into its environment, whether in the mountains of Kumrat, the pastoral valleys, or the serene canal-side retreats of Punjab.</p>
+        <a href="../contact.html" class="btn btn-gold">Book an Enquiry</a>
+      </div>
+      <div class="col-lg-6 reveal">
+        <img src="https://banumukhtar.com/assets/img/projectimg1.jpg" alt="Banu Mukhtar Hotels" class="img-fluid rounded-3 shadow-lg" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section-pad bg-charcoal">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <span class="section-eyebrow">The Experience</span>
+      <h2 class="section-title">Why Stay With <span class="text-gold">Us</span></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="value-card h-100">
+          <div class="value-icon"><i class="bi bi-star"></i></div>
+          <h5>State-of-the-Art Facilities</h5>
+          <p>Every property features premium amenities designed to elevate your stay — from fine dining to wellness centres.</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="value-card h-100">
+          <div class="value-icon"><i class="bi bi-binoculars"></i></div>
+          <h5>Unmatched Views</h5>
+          <p>Strategically positioned properties offering panoramic views of mountains, valleys, rivers, and natural scenery.</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="value-card h-100">
+          <div class="value-icon"><i class="bi bi-phone"></i></div>
+          <h5>Mobile App</h5>
+          <p>Seamless digital experience — book rooms, order services, explore activities, and manage your stay via our app.</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="value-card h-100">
+          <div class="value-icon"><i class="bi bi-person-heart"></i></div>
+          <h5>Top-Notch Customer Service</h5>
+          <p>Our hospitality professionals are trained to anticipate every need and ensure a memorable experience for every guest.</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="value-card h-100">
+          <div class="value-icon"><i class="bi bi-people"></i></div>
+          <h5>Dedicated Family Spaces</h5>
+          <p>Thoughtfully designed family-friendly areas, play zones, and activities ensuring comfort for guests of all ages.</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="value-card h-100">
+          <div class="value-icon"><i class="bi bi-wifi"></i></div>
+          <h5>24/7 Internet &amp; Security</h5>
+          <p>High-speed connectivity throughout the property, with round-the-clock security systems for complete peace of mind.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOTEL PROJECTS -->
+<section class="section-pad bg-surface-dark">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <span class="section-eyebrow">Our Properties</span>
+      <h2 class="section-title">Signature <span class="text-gold">Destinations</span></h2>
+    </div>
+
+    <!-- Kumrat Resort -->
+    <div class="row g-4 align-items-center mb-5 reveal">
+      <div class="col-lg-7">
+        <div class="row g-3">
+          <div class="col-6">
+            <img src="https://banumukhtar.com/assets/img/projectimg1.jpg" alt="The Kumrat Resort" class="img-fluid rounded-3 shadow" />
+          </div>
+          <div class="col-6">
+            <img src="https://banumukhtar.com/assets/img/projectimg2.jpg" alt="The Kumrat Resort" class="img-fluid rounded-3 shadow mb-3" />
+            <img src="https://banumukhtar.com/assets/img/projectimg3.jpg" alt="The Kumrat Resort" class="img-fluid rounded-3 shadow" />
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <span class="section-eyebrow">Property 01</span>
+        <h3 class="section-title">The Kumrat <span class="text-gold">Resort</span></h3>
+        <p class="text-muted-light mb-3">Nestled in the pristine Kumrat Valley of Khyber Pakhtunkhwa, this resort offers an unparalleled mountain escape. Surrounded by dense forests and crystal-clear rivers, The Kumrat Resort is a sanctuary of tranquillity and natural beauty.</p>
+        <ul class="mep-list">
+          <li><i class="bi bi-check2-circle text-gold me-2"></i>Premium Mountain Cabins &amp; Suites</li>
+          <li><i class="bi bi-check2-circle text-gold me-2"></i>Riverside Dining &amp; Bonfire Spaces</li>
+          <li><i class="bi bi-check2-circle text-gold me-2"></i>Adventure &amp; Trekking Activities</li>
+          <li><i class="bi bi-check2-circle text-gold me-2"></i>Family &amp; Group Packages Available</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Village Retreat -->
+    <div class="row g-4 align-items-center mb-5 reveal flex-lg-row-reverse">
+      <div class="col-lg-6">
+        <img src="https://banumukhtar.com/assets/img/projectimg4.jpg" alt="The Village Retreat" class="img-fluid rounded-3 shadow-lg" />
+      </div>
+      <div class="col-lg-6">
+        <span class="section-eyebrow">Property 02</span>
+        <h3 class="section-title">The Village <span class="text-gold">Retreat</span></h3>
+        <p class="text-muted-light mb-3">An authentic rural escape that celebrates the simplicity and richness of Pakistan's countryside. The Village Retreat offers guests a chance to reconnect with nature, culture, and community in a warm, welcoming setting.</p>
+        <ul class="mep-list">
+          <li><i class="bi bi-check2-circle text-gold me-2"></i>Traditional Architecture &amp; Modern Comforts</li>
+          <li><i class="bi bi-check2-circle text-gold me-2"></i>Farm-to-Table Dining Experience</li>
+          <li><i class="bi bi-check2-circle text-gold me-2"></i>Cultural Immersion Activities</li>
+          <li><i class="bi bi-check2-circle text-gold me-2"></i>Peaceful &amp; Secluded Surroundings</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Canal Residences -->
+    <div class="row g-4 align-items-center reveal">
+      <div class="col-lg-6">
+        <img src="https://banumukhtar.com/assets/img/projectimg5.jpg" alt="The Canal Residences" class="img-fluid rounded-3 shadow-lg" />
+      </div>
+      <div class="col-lg-6">
+        <span class="section-eyebrow">Property 03</span>
+        <h3 class="section-title">The Canal <span class="text-gold">Residences</span></h3>
+        <p class="text-muted-light mb-3">Located along the serene canals of Punjab, The Canal Residences offers a premium waterside living and retreat experience. With elegant architecture, lush landscaping, and breathtaking canal views, this property redefines leisure in urban Pakistan.</p>
+        <ul class="mep-list">
+          <li><i class="bi bi-check2-circle text-gold me-2"></i>Waterfront Villas &amp; Suites</li>
+          <li><i class="bi bi-check2-circle text-gold me-2"></i>Fine Dining &amp; Rooftop Terrace</li>
+          <li><i class="bi bi-check2-circle text-gold me-2"></i>Conference &amp; Event Facilities</li>
+          <li><i class="bi bi-check2-circle text-gold me-2"></i>Infinity Pool &amp; Spa</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section section-pad">
+  <div class="container text-center reveal">
+    <h2 class="section-title mb-3">Plan Your <span class="text-gold">Perfect Getaway</span></h2>
+    <p class="text-muted-light mb-4 mx-auto" style="max-width:560px;">Contact us to learn more about our properties, availability, and group booking packages.</p>
+    <a href="../contact.html" class="btn btn-gold btn-lg me-3">Contact Us</a>
+    <a href="index.html" class="btn btn-outline-light btn-lg">All Companies</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4 mb-4">
+      <div class="col-lg-4">
+        <div class="mb-3">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 155" height="52" role="img" aria-label="Banu Mukhtar Group" style="display:block;">
+    <defs>
+      <linearGradient id="fG" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#DBA84E"/><stop offset="40%" stop-color="#F2D27A"/><stop offset="100%" stop-color="#A8751C"/></linearGradient>
+      <linearGradient id="fGH" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#A8751C"/><stop offset="50%" stop-color="#F2D27A"/><stop offset="100%" stop-color="#A8751C"/></linearGradient>
+      <linearGradient id="fGV" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F2D27A"/><stop offset="100%" stop-color="#8A5E10"/></linearGradient>
+      <filter id="fSh"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#000" flood-opacity="0.5"/></filter>
+      <filter id="fGl"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    </defs>
+    <polygon points="80,7 112,25.5 112,62.5 80,81 48,62.5 48,25.5" fill="rgba(12,12,12,0.4)" stroke="url(#fG)" stroke-width="2.5" filter="url(#fSh)"/>
+    <rect x="76.5" y="18" width="7" height="52" fill="url(#fGV)" rx="0.8"/>
+    <rect x="56" y="22.5" width="52" height="4.5" fill="url(#fGH)" rx="0.8"/>
+    <line x1="104" y1="27" x2="104" y2="55" stroke="#D4A040" stroke-width="1.8" opacity="0.8"/>
+    <rect x="98.5" y="55" width="11" height="8.5" fill="url(#fG)" rx="1.2" filter="url(#fGl)"/>
+    <path d="M101.5,60 Q104,66 106.5,60" fill="none" stroke="rgba(0,0,0,0.6)" stroke-width="1.2"/>
+    <line x1="80" y1="18" x2="104" y2="24" stroke="#C8952A" stroke-width="1.4" opacity="0.6"/>
+    <line x1="80" y1="18" x2="58" y2="24" stroke="#C8952A" stroke-width="1.2" opacity="0.5"/>
+    <rect x="67" y="24" width="10" height="10" fill="url(#fG)" rx="1" opacity="0.85"/>
+    <rect x="69" y="26" width="6" height="5" fill="rgba(0,0,0,0.7)" rx="0.5"/>
+    <circle cx="80" cy="66" r="5" fill="none" stroke="url(#fG)" stroke-width="2"/>
+    <circle cx="80" cy="66" r="2" fill="url(#fG)"/>
+    <line x1="65" y1="68" x2="75" y2="66" stroke="url(#fGH)" stroke-width="2.2"/>
+    <line x1="95" y1="68" x2="85" y2="66" stroke="url(#fGH)" stroke-width="2.2"/>
+    <rect x="60" y="68" width="11" height="3" fill="url(#fG)" rx="0.5"/>
+    <rect x="93" y="68" width="11" height="3" fill="url(#fG)" rx="0.5"/>
+    <rect x="52" y="71" width="56" height="2" fill="url(#fGH)" rx="1" opacity="0.7"/>
+    <text x="138" y="51" font-family="Georgia,serif" font-size="36" font-weight="700" letter-spacing="7" fill="url(#fG)" filter="url(#fSh)">BANU MUKHTAR</text>
+    <rect x="138" y="61" width="390" height="0.9" fill="url(#fGH)" opacity="0.45"/>
+    <polygon points="333,56.5 338,61 333,65.5 328,61" fill="url(#fG)" opacity="0.9"/>
+    <text x="138" y="82" font-family="Georgia,sans-serif" font-size="9" letter-spacing="5" fill="#C8952A" opacity="0.9">ENGINEERING  &amp;  CONSTRUCTION  GROUP</text>
+  </svg>
+</div>
+        <p class="footer-desc">A diversified engineering and construction conglomerate committed to building Pakistan's future through excellence, innovation, and integrity.</p>
+      </div>
+      <div class="col-lg-2 col-md-4">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../projects.html">Projects</a></li>
+          <li><a href="../products.html">Products</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="https://banumukhtar.com/carrer.php" target="_blank">Careers</a></li>
+          <li><a href="https://banumukhtar.com/assets/Design-Capability.pdf" target="_blank">Capability</a></li>
+          <li><a href="https://banumukhtar.com/assets/Banu-Mukhtar-Group-Brochure(email).pdf" target="_blank">Download Brochure</a></li>
+          <li><a href="https://banumukhtar.com/assets/QHSE-Policy.pdf" target="_blank">QHSE Policy</a></li>
+          <li><a href="https://banumukhtar.com/assets/Sustainability.pdf" target="_blank">Sustainability</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-4">
+        <h6 class="footer-heading">Group Companies</h6>
+        <ul class="footer-links">
+          <li><a href="contracting.html">Engineering &amp; Contracting</a></li>
+          <li><a href="products.html">Concrete Products</a></li>
+          <li><a href="steel.html">Pre-Engineered Buildings</a></li>
+          <li><a href="mep.html">MEP Services</a></li>
+          <li><a href="interiors.html">Interiors</a></li>
+          <li><a href="hotels.html">Hotels &amp; Resorts</a></li>
+          <li><a href="farms.html">Farms</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-4">
+        <h6 class="footer-heading">Contact</h6>
+        <ul class="footer-links">
+          <li><i class="bi bi-geo-alt me-2 text-gold"></i>5-A, Ali Block, New Garden Town, Lahore (54000)</li>
+          <li><i class="bi bi-telephone me-2 text-gold"></i>+92 42 111-212-111</li>
+          <li><i class="bi bi-envelope me-2 text-gold"></i>info@banumukhtar.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="mb-0">&copy; 2024 Banu Mukhtar Group. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

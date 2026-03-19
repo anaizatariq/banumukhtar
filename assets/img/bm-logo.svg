@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 155" role="img" aria-label="Banu Mukhtar Group">
+  <defs>
+    <linearGradient id="gG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#DBA84E"/>
+      <stop offset="40%"  stop-color="#F2D27A"/>
+      <stop offset="100%" stop-color="#A8751C"/>
+    </linearGradient>
+    <linearGradient id="gGH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#A8751C"/>
+      <stop offset="50%"  stop-color="#F2D27A"/>
+      <stop offset="100%" stop-color="#A8751C"/>
+    </linearGradient>
+    <linearGradient id="gGV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#F2D27A"/>
+      <stop offset="100%" stop-color="#8A5E10"/>
+    </linearGradient>
+    <linearGradient id="gGVr" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%"   stop-color="#F2D27A"/>
+      <stop offset="100%" stop-color="#8A5E10"/>
+    </linearGradient>
+    <filter id="sh">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- ═══════════ ICON MARK ═══════════ -->
+  <!-- Outer hexagon — engineering nut/bolt motif -->
+  <polygon points="80,7 112,25.5 112,62.5 80,81 48,62.5 48,25.5"
+           fill="#0C0C0C" stroke="url(#gG)" stroke-width="2.5" filter="url(#sh)"/>
+
+  <!-- ── Crane silhouette inside hex ── -->
+  <!-- Mast / vertical tower: thick & proud -->
+  <rect x="76.5" y="18" width="7" height="52" fill="url(#gGV)" rx="0.8"/>
+
+  <!-- Horizontal jib (crane arm) extending right -->
+  <rect x="56" y="22.5" width="52" height="4.5" fill="url(#gGH)" rx="0.8"/>
+
+  <!-- Counter-jib (short left arm) — realistic crane balance -->
+  <!-- Already covered by the full jib above -->
+
+  <!-- Vertical hoist cable dropping from tip of jib -->
+  <line x1="104" y1="27" x2="104" y2="55" stroke="#D4A040" stroke-width="1.8" opacity="0.8"/>
+
+  <!-- Hook block at bottom of cable -->
+  <rect x="98.5" y="55" width="11" height="8.5" fill="url(#gG)" rx="1.2" filter="url(#glow)"/>
+  <!-- Hook U shape -->
+  <path d="M101.5,60 Q104,66 106.5,60" fill="none" stroke="#0C0C0C" stroke-width="1.2"/>
+
+  <!-- Diagonal back-stay cable from mast top to jib tip (structural) -->
+  <line x1="80" y1="18" x2="104" y2="24" stroke="#C8952A" stroke-width="1.4" opacity="0.6"/>
+
+  <!-- Left brace to counter-jib end -->
+  <line x1="80" y1="18" x2="58" y2="24" stroke="#C8952A" stroke-width="1.2" opacity="0.5"/>
+
+  <!-- Cab / operator box at base of mast on jib level -->
+  <rect x="67" y="24" width="10" height="10" fill="url(#gG)" rx="1" opacity="0.85"/>
+  <!-- cab window -->
+  <rect x="69" y="26" width="6" height="5" fill="#0C0C0C" rx="0.5" opacity="0.7"/>
+
+  <!-- Slewing ring (circle at mast base on platform) -->
+  <circle cx="80" cy="66" r="5" fill="none" stroke="url(#gG)" stroke-width="2"/>
+  <circle cx="80" cy="66" r="2" fill="url(#gG)"/>
+
+  <!-- Base out-riggers / foundation lines -->
+  <line x1="65" y1="68" x2="75" y2="66" stroke="url(#gGH)" stroke-width="2.2"/>
+  <line x1="95" y1="68" x2="85" y2="66" stroke="url(#gGH)" stroke-width="2.2"/>
+  <rect x="60" y="68" width="11" height="3" fill="url(#gG)" rx="0.5"/>
+  <rect x="93" y="68" width="11" height="3" fill="url(#gG)" rx="0.5"/>
+
+  <!-- Ground line -->
+  <rect x="52" y="71" width="56" height="2" fill="url(#gGH)" rx="1" opacity="0.7"/>
+
+  <!-- ═══════════ WORDMARK ═══════════ -->
+  <!-- Primary name — large, tracked, serif/display -->
+  <text x="138" y="51"
+        font-family="'Cormorant Garamond', 'Garamond', 'Big Caslon', 'Didot', Georgia, serif"
+        font-size="36"
+        font-weight="700"
+        letter-spacing="7"
+        fill="url(#gG)"
+        filter="url(#sh)">BANU MUKHTAR</text>
+
+  <!-- Horizontal rule — full width under name -->
+  <rect x="138" y="61" width="390" height="0.9" fill="url(#gGH)" opacity="0.45"/>
+
+  <!-- Diamond accent centred on rule -->
+  <polygon points="333,56.5 338,61 333,65.5 328,61" fill="url(#gG)" opacity="0.9"/>
+
+  <!-- Tagline — small caps spaced out -->
+  <text x="138" y="82"
+        font-family="'Optima', 'Gill Sans MT', 'Gill Sans', 'Futura', 'Century Gothic', sans-serif"
+        font-size="9"
+        font-weight="400"
+        letter-spacing="5"
+        fill="#C8952A"
+        opacity="0.9">ENGINEERING  &amp;  CONSTRUCTION  GROUP</text>
+
+  <!-- Secondary thin rule -->
+  <rect x="138" y="93" width="280" height="0.5" fill="#C8952A" opacity="0.20"/>
+
+  <!-- Est. / Since line -->
+  <text x="138" y="107"
+        font-family="'Cormorant Garamond', Georgia, serif"
+        font-size="9.5"
+        letter-spacing="3.5"
+        fill="#ffffff"
+        opacity="0.28">EST. 1964  ·  LAHORE, PAKISTAN</text>
+
+</svg>
